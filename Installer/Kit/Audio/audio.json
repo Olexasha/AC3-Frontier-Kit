@@ -1,0 +1,63 @@
+{
+  "path": "sounddata/pc/sounds_sfx.pck",
+  "size": 1716094170,
+  "beforeSha256": "f866a8abebc02fa92d7464c32f7b81cc2650533a0e5906d57d8fd6b150cbde37",
+  "afterSha256": "c198f6c9b223b561b45fd8e5df5481ae84598e51b2a233f56df17c278016261a",
+  "move": {
+    "from": 27453847,
+    "to": 27444031,
+    "size": 28
+  },
+  "edits": [
+    {
+      "offset": 27163246,
+      "before": "00",
+      "after": "01"
+    },
+    {
+      "offset": 27163696,
+      "before": "00",
+      "after": "01"
+    },
+    {
+      "offset": 27164146,
+      "before": "00",
+      "after": "01"
+    },
+    {
+      "offset": 27165594,
+      "before": "00",
+      "after": "01"
+    },
+    {
+      "offset": 27165625,
+      "before": "d4a93017",
+      "after": "609b7618"
+    },
+    {
+      "offset": 27444040,
+      "before": "03",
+      "after": "02"
+    },
+    {
+      "offset": 27444072,
+      "before": "7fb99629",
+      "after": "915a2035"
+    },
+    {
+      "offset": 44062597,
+      "before": "0000",
+      "after": "4040"
+    },
+    {
+      "offset": 44074820,
+      "before": "0000",
+      "after": "4040"
+    },
+    {
+      "offset": 44112166,
+      "before": "0000",
+      "after": "4040"
+    }
+  ]
+}

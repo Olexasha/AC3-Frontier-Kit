@@ -1,0 +1,12 @@
+# Preserve byte-for-byte copies of the release sources and manifests.
+Plugins/** -text
+Installer/** -text
+Release-SHA256.txt -text
+*.md text eol=lf
+Plugins/**/*.md -text
+Installer/**/*.md -text
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Vendored headers retain their original licenses.
+Plugins/Source/QuickSelect/SDK/** linguist-vendored

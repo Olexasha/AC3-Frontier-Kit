@@ -1,0 +1,126 @@
+[
+  {
+    "file": "Audio/audio.json",
+    "hash": "39999ab0dcf5c32f6652833845b7a4c08c7f717df3c2753f1450d6ca2c59c942"
+  },
+  {
+    "file": "Audio/Audio.ps1",
+    "hash": "9779a85ebd4dd11ca412a9f5823597f963c8925ef412c0503c314a7c47b08426"
+  },
+  {
+    "file": "Engine.ps1",
+    "hash": "827a1909e5ff85f7187f5c1c9da68ad27a6ba8554c332878bd53eb565dedeee3"
+  },
+  {
+    "file": "Files.json",
+    "hash": "69ee9fe1eb054a2fbb0a02328ca0b95c21d09234405f1e7a9f75be3c01bb2b56"
+  },
+  {
+    "file": "Forge/DataPC_DX11.forge.frp",
+    "hash": "744795790e274f212ee2b800f307c903196bf1c3f938a58c9b0bfb6d276820f0"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_Boston_Under.forge.frp",
+    "hash": "1720920f1735e5066042ceeaaf8217e72dbd5ad823a40f8a46f9c4a4177f3635"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_Brewery.forge.frp",
+    "hash": "fd54159458711cda6b925424c1446a30aadbb1d2a1228a62b401d3df26399f82"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_BunkerHill.forge.frp",
+    "hash": "30a421af5f628aa73e0c549de9cb427e6b7635dfe437631e1d49de6a9fc98b42"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_Castle.forge.frp",
+    "hash": "0918aa44351a8f7692f4e64387789f38afe1fec796c081f2a9c2aeee8f18ee7e"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_Cozumel.forge.frp",
+    "hash": "67fab47390057fcec9343c64754470b96aabf7c4e03bb078a07a8949578529e1"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_DLCWestpoint_2_dlc.forge.frp",
+    "hash": "e80716c30b51fd559ddbd929413f695fcbc11369209678eb98bd742e66702268"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_FortWolcott.forge.frp",
+    "hash": "5768a538ee254d2073eaf6fe21c7238847150e35b640d53f351c7a861c46e9da"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_Frontier.forge.frp",
+    "hash": "eacf36d090e5d825c03fe074e1e7746241d80e05664ec78550ee753c88c16b5b"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_GhostShip.forge.frp",
+    "hash": "51dc1ad42348a5b8f025f9d745f09e3f8a79673936b42a8e7a410eb232965b52"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_NewYork_Under.forge.frp",
+    "hash": "f6f9cbf9aef5242b7d0b28e9608e828b32daa8ec37ef8f6a553fa92dc7a799d1"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_OakIsland.forge.frp",
+    "hash": "a2c4d18631645e3bd5ae1458f53df7a1bdd241a26d8323da07a1d651bd0b3bd0"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_PadreIsland.forge.frp",
+    "hash": "3e1ec08f58fbcbba29ca553a1fb5f8af36052d65b4a023443da7fae7edfc0f87"
+  },
+  {
+    "file": "Forge/DataPC_DX11_AC3_Philadelphia.forge.frp",
+    "hash": "722c8f6f7195a3fa2d0c97825a684c5ce4be499e197ce36231865bc68df3ab38"
+  },
+  {
+    "file": "Forge/Forge.cs",
+    "hash": "be2279227937febc088bb8f113deb70c3828b5364a879d507e35e90d6d6251b8"
+  },
+  {
+    "file": "Forge/Forge.json",
+    "hash": "fafa3a5d611d77d3eeedaae284c4fded0f7e845725a3078a7ec62b03e96ea6eb"
+  },
+  {
+    "file": "Forge/Format.md",
+    "hash": "78c11d0e25a56e2bfec56fc096814da93218487c25f586b447a6b17c586c6055"
+  },
+  {
+    "file": "Payload/AC3_QuickSelectHUD.addon64",
+    "hash": "31b6296c18504e2e4eafc84f1393c365c00e36938230535baf40829abd211072"
+  },
+  {
+    "file": "Payload/scripts/AC3_BAM_Combat.asi",
+    "hash": "412a0c6c3c3c4c0e53ab7c2ee6ed3278ef2dd0a89e35f149345fb49b427fc282"
+  },
+  {
+    "file": "Payload/scripts/AC3_BAM_Trace.asi",
+    "hash": "b59eda471fab01e111308eacd58993219ac25ad95583f47a01225ab211b9c0d9"
+  },
+  {
+    "file": "Payload/scripts/AC3_EnglishKeys.asi",
+    "hash": "d523cad8cec5e7fc7639de634c69e07c0d3ff3d34cee0ed19c6f766da6d67dde"
+  },
+  {
+    "file": "Payload/scripts/AC3_QuickSelect.asi",
+    "hash": "8a81b0341e6a8831e9f7a4d9eafdc5811d8de0f4e074ea5ad2ac639a787633a0"
+  },
+  {
+    "file": "Payload/scripts/AC3_QuickSelect.ini",
+    "hash": "4c250e2a29c1b48f84ac2b7a8d79e6f384d2a7afd8429e16da014bf1087a1d10"
+  },
+  {
+    "file": "Payload/scripts/AC3_Stealth.asi",
+    "hash": "6f2873d75362f2b78aaffbf7cff5c7556faca0dcfb0404759dda5c35d4e9db64"
+  },
+  {
+    "file": "Payload/scripts/AC3_Stealth.ini",
+    "hash": "31d48c81e07709d5df8c36b8f3860bba3f450b3a6815fea8df56494ba80965a4"
+  },
+  {
+    "file": "UI.ps1",
+    "hash": "077bd50be4993a1b3b1c611bf340a3098f0f1308e44f89b2f10b550d0fec1798"
+  },
+  {
+    "file": "UI.xaml",
+    "hash": "e9d202bbef48b7388efcafe7933b071b84353cb981ef82383e9421f25fd5f24d"
+  }
+]

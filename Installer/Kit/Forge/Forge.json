@@ -1,0 +1,100 @@
+[
+  {
+    "name": "DataPC_DX11.forge",
+    "source": "bba23274c8f65022f1cf82ec9d6e2e0214c9d8d0f20fa68f094444011c9d833e",
+    "target": "3a2ff606a412798c1bbef5aa4292ad3adfaf62a7c12b31fb6bc0acb01ca16630",
+    "bytes": 1808924672,
+    "group": "core"
+  },
+  {
+    "name": "DataPC_DX11_AC3_Frontier.forge",
+    "source": "a0498f014d587503c5d7ffd4864cd92b95e33ef0a5409feaff2b172ec3fa5c44",
+    "target": "d8292a94fe181ee7ab55b1ca14b630c0d11dcc2a12a59fae39012ccfed7888b1",
+    "bytes": 1912143872,
+    "group": "frontier"
+  },
+  {
+    "name": "DataPC_DX11_AC3_DLCWestpoint_2_dlc.forge",
+    "source": "8f502d508c8d912627b74df2086f74c8790cc32c45e4f6bc49da00e712bd49b1",
+    "target": "61064f04c14d2236f4977611401f63fd5b978a2b425ea7b06a29efee182d1cfb",
+    "bytes": 322633728,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_Boston_Under.forge",
+    "source": "3e98b09731cd40a4832d77f0c674062f0f37bc76c2df8fb4c8a60a01e4eb704e",
+    "target": "5f31c93795de1192b2ec758f7564017c0a645656ef8c652455940e3779952a82",
+    "bytes": 182878208,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_NewYork_Under.forge",
+    "source": "d6371d69f62894c3d77f3c3e9cf973fd9630f57dfcc604cd671951678cbd8cc3",
+    "target": "6806543edcf996004e9513b741523344fe08b729f4d0c5ea96593eee50722c7c",
+    "bytes": 174260224,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_Brewery.forge",
+    "source": "e0ff71f9ca3a0a1d2897c6e94f248d3ad34b30a864f4cd012bfd55aad6e4ad97",
+    "target": "44bb8bdec94f308d7c97ea24b1e534561927efc32410985da42ef1c10b84990d",
+    "bytes": 327090176,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_BunkerHill.forge",
+    "source": "5b17e66080bf199961e3992cc34ae3603667e302c6d1505873415f881e65f5ae",
+    "target": "d979630bccc4b429a94870020b168b72c05455e7ccaf66d3b18f3aa717673b94",
+    "bytes": 600604672,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_Philadelphia.forge",
+    "source": "afe2fce85e65dc6cbac96ff6ab8a83abf4cf304aae4399a288d0cef67778c370",
+    "target": "1afe14472c30a3809847495f071ebd0667f93e4b1569b6095f6fd935d5f41198",
+    "bytes": 79527936,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_Castle.forge",
+    "source": "4dce8daa55af9bdc54e6d79afd63a48da81486d249eee47f5556118aed3b6155",
+    "target": "0320f06c4ba458d8de1097b8fa8277703af0dd566da514e7190c3d4ccb6f2400",
+    "bytes": 261226496,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_Cozumel.forge",
+    "source": "7e48536a4679e3ada353fd05d6f2ad2efb794a08070e482c0e94d168c1c07427",
+    "target": "f46e59e676b02cb6a9d859fa14090711501807057f77913af4cd4f50d5975e39",
+    "bytes": 279543808,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_FortWolcott.forge",
+    "source": "ce6fd610a7eb24fd4e8bb6e6d00f599e871a2c727a112f50c0440b8183bbcb9e",
+    "target": "264ca5cc1fdf7ed53b763d9bb8d35d7e8f3cac131af9494857295d780a2a742b",
+    "bytes": 462094336,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_GhostShip.forge",
+    "source": "ac2e0b8ab2b31fbad5638758a2b5806cfd17ac324e9db64f6802550ec3cb5eb2",
+    "target": "4f8346c11c2632d1db372854fdcde603e021e556b3043aba2ca400a291293cf9",
+    "bytes": 186187776,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_OakIsland.forge",
+    "source": "1763fc4df3dfc2fa2934798ae861b5a4179514fb3b280a48aee2001b09bbddc3",
+    "target": "34da0d848697fc4261c8960ae8bd9f051f36000ddf7278716fc24f26fed4a5eb",
+    "bytes": 297074688,
+    "group": "areas"
+  },
+  {
+    "name": "DataPC_DX11_AC3_PadreIsland.forge",
+    "source": "502029c3218937072629b34567bf0d3104026d0f43f669963f993019d7bd5290",
+    "target": "c654f067cb0e9ac649e97363b201a3c177a2cfe9cea3baac1bb6e8a0c67ba5cf",
+    "bytes": 244154368,
+    "group": "areas"
+  }
+]

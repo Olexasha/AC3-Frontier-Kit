@@ -1,0 +1,20 @@
+# Local compiler output and IDE state
+build/
+.vs/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+
+# Keep release binaries, patch data and local game assets out of source control
+*.asi
+*.addon64
+*.exe
+*.dll
+*.frp
+*.forge
+*.pck
+*.save
+*.zip
+*.log
